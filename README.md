@@ -24,7 +24,7 @@
 
 </div>
 
-## Hello, I'm Vaishnavi! 👋
+## Hey, I'm Vaishnavi! 👋
 
 I'm a Software Developer passionate about building modern web applications, scalable backend systems, and AI-powered digital products.
 

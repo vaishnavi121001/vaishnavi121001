@@ -1,255 +1,206 @@
+# 👩‍💻 Vaishnavi Tijare
 
-<div align="center">
+### Software Developer | Backend Engineer | AI Application Developer
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,40:24105C,100:075985&height=220&section=header&text=VAISHNAVI%20TIJARE&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20BACKEND%20ENGINEER%20%7C%20AI%20DEVELOPER&descSize=14&descAlignY=62" width="100%"/>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:0369A1&height=230&section=header&text=VAISHNAVI%20TIJARE&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Building%20Scalable%20Applications%20%7C%20Exploring%20Intelligent%20Technology&descSize=14&descAlignY=60](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:312E81,100:0369A1\&height=230\&section=header\&text=VAISHNAVI%20TIJARE\&fontSize=48\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=38\&desc=Building%20Scalable%20Applications%20%7C%20Exploring%20Intelligent%20Technology\&descSize=14\&descAlignY=60)" width="100%"/>
+\</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=700&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+Intelligent+Applications;Python+%7C+Django+%7C+Next.js;Backend+Engineering+%7C+AI+Integration;Turning+Ideas+Into+Digital+Products"/>
+\<p align="center">
+&#x20; \<a href="[https://github.com/vaishnavi121001](https://github.com/vaishnavi121001)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://linkedin.com/in/vaishnavi-tijare-71b4522a9](https://linkedin.com/in/vaishnavi-tijare-71b4522a9)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="mailto\:tijarevaishnavi12\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+&#x20; \</a>
+\</p>
 
-<br/>
-
-<a href="https://github.com/vaishnavi121001">
-<img src="https://img.shields.io/badge/GITHUB-PROFILE-8B5CF6?style=for-the-badge&logo=github"/>
-</a>
-<a href="https://linkedin.com/in/vaishnavi-tijare-71b4522a9">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-<a href="mailto:tijarevaishnavi12@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-CONTACT-EC4899?style=for-the-badge&logo=gmail"/>
-</a>
-
-<br/><br/>
-
-`MCA GRADUATE` &nbsp; `CGPA 8.80` &nbsp; `PUNE, INDIA`
-
-</div>
-
----
-
-## 01. DEVELOPER DASHBOARD
-
-<table>
-<tr>
-<td width="60%" valign="top">
-
-### ABOUT ME
-
-Software Developer passionate about building scalable backend systems, modern web applications, and AI-powered products.
-
-I enjoy transforming ideas into practical solutions through clean architecture, intelligent integrations, and modern technologies.
-
-**Core Expertise**
-
-- Backend Engineering
-- Full-Stack Development
-- Generative AI & LLM Integration
-- REST API Development
-- Workflow Automation
-
-</td>
-<td width="40%" align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=vaishnavi121001&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=A78BFA&icon_color=38BDF8&text_color=CBD5E1&rank_icon=github" width="100%"/>
-
-</td>
-</tr>
-</table>
+\<p align="center">
+&#x20; 🎓 MCA Graduate \&nbsp; | \&nbsp; 📍 Pune, India \&nbsp; | \&nbsp; ⭐ CGPA: 8.80
+\</p>
 
 ---
 
-## 02. 3D TECHNOLOGY UNIVERSE
+## ✨ ABOUT ME
 
-<div align="center">
+I'm a Software Developer passionate about creating practical, scalable, and intelligent software solutions.
 
-### PROGRAMMING LANGUAGES
+My interests lie in backend engineering, full-stack development, and integrating AI into modern applications. I enjoy solving real-world problems, exploring new technologies, and building applications that combine functionality with a great user experience.
 
-<img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts&theme=dark"/>
+**What I bring to the table:**
 
-### FRONTEND DEVELOPMENT
-
-<img src="https://skillicons.dev/icons?i=nextjs,react,html,css,tailwind,bootstrap&theme=dark"/>
-
-### BACKEND DEVELOPMENT
-
-<img src="https://skillicons.dev/icons?i=django,nodejs&theme=dark"/>
-
-### DATABASE TECHNOLOGIES
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,sqlite&theme=dark"/>
-
-### TOOLS & PLATFORMS
-
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,figma,linux,vercel&theme=dark"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/GENERATIVE_AI-8B5CF6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLM_INTEGRATION-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/PROMPT_ENGINEERING-0891B2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/REST_APIs-DB2777?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/JWT_AUTH-7C3AED?style=for-the-badge"/>
-
-</div>
+- Backend development and REST API design
+- Full-stack web application development
+- Generative AI and LLM integration
+- Database design and management
+- Authentication and role-based access control
+- Workflow automation and application development
 
 ---
 
-## 03. PROJECT CONTROL CENTER
+## 🛠️ TECHNICAL SKILLS
 
-<table>
-<tr>
-<td width="50%" valign="top" align="center">
+### Programming Languages
 
-### MEDHAVATIKA
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,cpp,js,ts&theme=dark](https://skillicons.dev/icons?i=python,java,cpp,js,ts\&theme=dark)"/>
+\</p>
 
-<img src="https://img.shields.io/badge/CURRENT_PROJECT-22C55E?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LOCAL_DEVELOPMENT-6366F1?style=for-the-badge"/>
+### Frontend Development
 
-Currently working on the Medhavatika digital platform, focusing on development and functionality.
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap&theme=dark](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap\&theme=dark)"/>
+\</p>
 
-**Development Status**
+### Backend Development
 
-- Active Development
-- Local Testing
-- Ongoing Implementation
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=django,nodejs&theme=dark](https://skillicons.dev/icons?i=django,nodejs\&theme=dark)"/>
+\</p>
 
-**Environment:** Localhost
+### Databases
 
-<sub>Public demo will be added after deployment.</sub>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,supabase,sqlite&theme=dark](https://skillicons.dev/icons?i=mysql,postgres,supabase,sqlite\&theme=dark)"/>
+\</p>
 
-</td>
+### Tools & Platforms
 
-<td width="50%" valign="top" align="center">
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,postman,vscode,figma,linux,vercel&theme=dark](https://skillicons.dev/icons?i=git,github,postman,vscode,figma,linux,vercel\&theme=dark)"/>
+\</p>
 
-### INTELLIA360
+### Additional Technologies
 
-<img src="https://img.shields.io/badge/AI_POWERED-8B5CF6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/EDTECH-0EA5E9?style=for-the-badge"/>
 
-AI-powered educational platform focused on personalized learning and intelligent tutoring.
+
+
+\
+
+
+---
+
+## 🚀 FEATURED PROJECTS
+
+### 01. INTELLIA360
+
+**AI-Powered Educational Platform**
+
+An intelligent educational platform focused on personalized learning experiences and AI-powered tutoring.
 
 **Key Features**
 
-- AI-powered learning
-- Interactive lessons
+- AI-powered learning assistance
+- Interactive learning experiences
 - LLM API integration
 - Learning analytics
-- Gamification
+- Gamification-based learning
 
 **Technology Stack**
 
 `Next.js` `React` `TypeScript` `Supabase`
 
-<a href="https://github.com/vaishnavi121001/intellia360">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github"/>
-</a>
+\<p>
+&#x20; \<a href="[https://github.com/vaishnavi121001/intellia360](https://github.com/vaishnavi121001/intellia360)">
+&#x20;   \<img src="[https://img.shields.io/badge/VIEW_ON_GITHUB-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/VIEW_ON_GITHUB-181717?style=for-the-badge\&logo=github)"/>
+&#x20; \</a>
+\</p>
 
-</td>
-</tr>
+---
 
-<tr>
-<td colspan="2" align="center">
+### 02. JK OFFICE SUITE
 
-### JK OFFICE SUITE
+**Enterprise Employee Management System**
 
-<img src="https://img.shields.io/badge/ENTERPRISE_APPLICATION-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/TEAM_LEAD-2563EB?style=for-the-badge"/>
+An enterprise-style employee management platform designed to simplify organizational operations, employee administration, and workflow management.
 
-Enterprise-style employee management platform designed to streamline organizational operations and automate workflows.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**CORE FEATURES**
+**Core Features**
 
 - Multi-role authentication
-- QR-based attendance
+- QR-based attendance management
 - Email OTP verification
-- Task management
-- Leave management
-
-</td>
-<td width="50%" valign="top">
-
-**WORKFLOW FEATURES**
-
+- Task and leave management
 - Role-based dashboards
 - Approval workflows
-- Employee management
-- PDF report generation
 - Hierarchical permissions
+- PDF report generation
 
-</td>
-</tr>
-</table>
-
-**TECH STACK**
+**Technology Stack**
 
 `Python` `Django` `JavaScript` `HTML` `CSS` `SQLite`
 
-</td>
-</tr>
-</table>
+**Role:** Team Lead
 
 ---
 
-## 04. GITHUB ANALYTICS
+### 03. MEDHAVATIKA
 
-<div align="center">
+**Digital Platform – Currently in Development**
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vaishnavi121001&bg_color=050816&color=A78BFA&line=38BDF8&point=FFFFFF&area=true&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY"/>
+Currently working on the Medhavatika digital platform, focusing on application development, functionality, and implementation.
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vaishnavi121001&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=A78BFA&icon_color=38BDF8"/>
+**Development Progress**
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaishnavi121001&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=A78BFA"/>
+- Active development
+- Feature implementation
+- Local testing
+- Ongoing improvements
 
-<img width="75%" src="https://streak-stats.demolab.com?user=vaishnavi121001&theme=tokyonight&hide_border=true&background=050816&ring=A78BFA&fire=38BDF8"/>
+**Environment:** Local Development
 
-</div>
-
----
-
-
-
-## 05. CURRENTLY EXPLORING
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/GENERATIVE_AI-8B5CF6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI_AGENTS-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLM_APPLICATIONS-0D9488?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SYSTEM_DESIGN-DB2777?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SAAS_ARCHITECTURE-7C3AED?style=for-the-badge"/>
-
-</div>
+*Public project link will be added after deployment.*
 
 ---
 
-## 06. CONNECT WITH ME
+## 📊 GITHUB CONTRIBUTIONS
 
-<div align="center">
+\<p align="center">
+&#x20; \<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=vaishnavi121001&bg_color=0D1117&color=A78BFA&line=38BDF8&point=FFFFFF&area=true&hide_border=true&custom_title=MY%20DEVELOPMENT%20ACTIVITY](https://github-readme-activity-graph.vercel.app/graph?username=vaishnavi121001\&bg_color=0D1117\&color=A78BFA\&line=38BDF8\&point=FFFFFF\&area=true\&hide_border=true\&custom_title=MY%20DEVELOPMENT%20ACTIVITY)"/>
+\</p>
 
-<a href="https://linkedin.com/in/vaishnavi-tijare-71b4522a9">
-<img src="https://img.shields.io/badge/LINKEDIN-LET'S_CONNECT-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
+\<p align="center">
+&#x20; \<img width="48%" src="[https://github-readme-stats.vercel.app/api?username=vaishnavi121001&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=38BDF8](https://github-readme-stats.vercel.app/api?username=vaishnavi121001\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=A78BFA\&icon_color=38BDF8)"/>
+&#x20; \<img width="48%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=vaishnavi121001&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA](https://github-readme-stats.vercel.app/api/top-langs/?username=vaishnavi121001\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=A78BFA)"/>
+\</p>
 
-<a href="mailto:tijarevaishnavi12@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-GET_IN_TOUCH-EA4335?style=for-the-badge&logo=gmail"/>
-</a>
+\<p align="center">
+&#x20; \<img width="65%" src="[https://streak-stats.demolab.com?user=vaishnavi121001&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=38BDF8](https://streak-stats.demolab.com?user=vaishnavi121001\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=A78BFA\&fire=38BDF8)"/>
+\</p>
 
-<a href="https://github.com/vaishnavi121001">
-<img src="https://img.shields.io/badge/GITHUB-EXPLORE_MY_WORK-181717?style=for-the-badge&logo=github"/>
-</a>
+---
 
-<br/><br/>
+## 🌱 CURRENTLY EXPLORING
 
-<img src="https://komarev.com/ghpvc/?username=vaishnavi121001&style=for-the-badge&color=8B5CF6&label=PROFILE+VIEWS"/>
+I'm continuously expanding my knowledge and exploring technologies that help me build better software.
 
-<br/><br/>
+- Generative AI and Large Language Models
+- AI Agents and Intelligent Applications
+- Advanced Backend Engineering
+- System Design and Scalable Architecture
+- SaaS Application Development
+- Modern Full-Stack Technologies
 
-**BUILDING INTELLIGENT SOLUTIONS. CREATING MEANINGFUL IMPACT.**
+---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:075985,50:24105C,100:050816&height=120&section=footer" width="100%"/>
+## 🎯 MY DEVELOPMENT PHILOSOPHY
 
-</div>
+> "Great software is not just about writing code. It's about solving problems, creating value, and making technology useful."
+
+I believe in continuous learning, writing maintainable code, collaborating with others, and turning innovative ideas into meaningful digital products.
+
+---
+
+## 🤝 LET'S CONNECT
+
+I'm always interested in connecting with developers, exploring new opportunities, collaborating on projects, and learning from the tech community.
+
+\<p align="center">   \<a href="[https://linkedin.com/in/vaishnavi-tijare-71b4522a9](https://linkedin.com/in/vaishnavi-tijare-71b4522a9)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge\&logo=linkedin)"/>   \</a>   \<a href="mailto\:tijarevaishnavi12\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Let](https://img.shields.io/badge/Email-Let)'s%20Talk-EA4335?style=for-the-badge&logo=gmail"/>   \</a>   \<a href="[https://github.com/vaishnavi121001](https://github.com/vaishnavi121001)">     \<img src="[https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge\&logo=github)"/>   \</a> \</p>
+
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=vaishnavi121001&style=flat-square&color=8B5CF6&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=vaishnavi121001\&style=flat-square\&color=8B5CF6\&label=PROFILE+VIEWS)"/> \</p>
+
+\<p align="center">   \<b>BUILDING IDEAS. WRITING CODE. CREATING IMPACT. 🚀\</b> \</p>
+
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0369A1,50:312E81,100:0F172A&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0369A1,50:312E81,100:0F172A\&height=120\&section=footer)" width="100%"/> \</p>

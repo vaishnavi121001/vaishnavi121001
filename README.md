@@ -1,33 +1,27 @@
-<table>
-<tr>
-<td width="65%" valign="middle">
 
-<h1 align="left">VAISHNAVI TIJARE</h1>
+<div align="center">
 
-<h3>Software Developer | Backend Engineer | AI Enthusiast</h3>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:FFFFFF,50:F1F5FF,100:EDE9FE&height=8&section=header"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=17&duration=3000&pause=900&color=64748B&width=450&lines=Building+Intelligent+Applications;Exploring+Generative+AI;Creating+Modern+Digital+Experiences"/>
+VAISHNAVI TIJARE
+
+Software Developer · Backend Engineer · AI Enthusiast
+
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=19&duration=3000&pause=900&color=64748B&center=true&vCenter=true&width=650&lines=Building+Intelligent+Applications;Creating+Modern+Digital+Experiences;Exploring+Generative+AI+%26+LLMs;Turning+Ideas+Into+Reality"/>
 
 <br/>
 
-<a href="https://github.com/vaishnavi121001">GitHub</a> ·
-<a href="https://linkedin.com/in/vaishnavi-tijare-71b4522a9">LinkedIn</a> ·
-<a href="mailto:tijarevaishnavi12@gmail.com">Email</a>
+<a href="https://github.com/vaishnavi121001"><img src="https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=white"/></a>
+<a href="https://linkedin.com/in/vaishnavi-tijare-71b4522a9"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:tijarevaishnavi12@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/MCA%20GRADUATE-EDE9FE?style=flat-square"/>
-<img src="https://img.shields.io/badge/CGPA-8.80-DBEAFE?style=flat-square"/>
+<img src="https://img.shields.io/badge/MCA%20GRADUATE-F8FAFC?style=flat-square&labelColor=E0E7FF&color=F8FAFC"/> <img src="https://img.shields.io/badge/CGPA%208.80-F8FAFC?style=flat-square&labelColor=E0E7FF&color=F8FAFC"/> <img src="https://img.shields.io/badge/PUNE%2C%20INDIA-F8FAFC?style=flat-square&labelColor=E0E7FF&color=F8FAFC"/>
 
-</td>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:FFFFFF,50:DBEAFE,100:EDE9FE&height=3&section=header"/>
 
-<td width="35%" align="center" valign="middle">
-
-<img src="https://media.giphy.com/media/3o7qE1YN7aBOFPRw8E/giphy.gif" width="260"/>
-
-</td>
-</tr>
-</table>
+</div>
 
 ## Hey, I'm Vaishnavi! 
 

@@ -24,17 +24,17 @@
 
 </div>
 
-## Hey, I'm Vaishnavi! 👋
+## Hey, I'm Vaishnavi! 
 
 I'm a Software Developer passionate about building modern web applications, scalable backend systems, and AI-powered digital products.
 
 I enjoy combining technology, creativity, and problem-solving to turn ideas into practical solutions.
 
-- 💻 Interested in Backend and Full-Stack Development.
-- 🤖 Exploring Generative AI and Large Language Models.
-- ⚙️ Building applications using Python and Django.
-- 🌐 Developing modern web experiences with React and Next.js.
-- ✨ Always learning, experimenting, and building.
+-  Interested in Backend and Full-Stack Development.
+-  Exploring Generative AI and Large Language Models.
+-  Building applications using Python and Django.
+-  Developing modern web experiences with React and Next.js.
+-  Always learning, experimenting, and building.
 
 ---
 

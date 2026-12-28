@@ -5,7 +5,7 @@
 
 VAISHNAVI TIJARE
 
-Software Developer · Backend Engineer · AI Enthusiast
+Software Developer · Backend Engineer · Full Stack Developer
 
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=19&duration=3000&pause=900&color=64748B&center=true&vCenter=true&width=650&lines=Building+Intelligent+Applications;Creating+Modern+Digital+Experiences;Exploring+Generative+AI+%26+LLMs;Turning+Ideas+Into+Reality"/>
 

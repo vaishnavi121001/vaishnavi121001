@@ -17,9 +17,8 @@ Software Developer · Backend Engineer · Full Stack Developer
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/MCA%20GRADUATE-F8FAFC?style=flat-square&labelColor=E0E7FF&color=F8FAFC"/> <img src="https://img.shields.io/badge/CGPA%208.80-F8FAFC?style=flat-square&labelColor=E0E7FF&color=F8FAFC"/> <img src="https://img.shields.io/badge/PUNE%2C%20INDIA-F8FAFC?style=flat-square&labelColor=E0E7FF&color=F8FAFC"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:FFFFFF,50:DBEAFE,100:EDE9FE&height=3&section=header"/>
+
 
 </div>
 

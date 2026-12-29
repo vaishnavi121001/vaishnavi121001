@@ -164,9 +164,9 @@ I'm interested in building intelligent applications that combine traditional sof
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vaishnavi121001&bg_color=ffffff&color=64748b&line=818cf8&point=3b82f6&area=true&hide_border=true&custom_title=My%20Contribution%20Journey"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vaishnavi121001&show_icons=true&theme=default&hide_border=true&bg_color=ffffff&title_color=4f46e5&icon_color=818cf8&text_color=475569"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaishnavi121001&layout=compact&theme=default&hide_border=true&bg_color=ffffff&title_color=4f46e5&text_color=475569"/>
+
+
 
 <img width="75%" src="https://streak-stats.demolab.com?user=vaishnavi121001&theme=default&hide_border=true&background=ffffff&ring=818cf8&fire=6366f1&currStreakLabel=4f46e5"/>
 

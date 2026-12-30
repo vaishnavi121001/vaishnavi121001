@@ -98,15 +98,7 @@ An intelligent educational platform focused on personalized learning and interac
 
 An enterprise-style employee management platform designed to streamline organizational operations.
 
-**Key Features**
-- Multi-role authentication
-- QR-based attendance
-- Email OTP verification
-- Task and leave management
-- Role-based dashboards
-- Approval workflows
-- PDF report generation
-- Hierarchical permissions
+
 
 **Built With:** `Python` `Django` `JavaScript` `HTML` `CSS` `SQLite`
 

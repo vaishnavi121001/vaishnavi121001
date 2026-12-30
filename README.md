@@ -80,12 +80,7 @@ I enjoy combining technology, creativity, and problem-solving to turn ideas into
 
 An intelligent educational platform focused on personalized learning and interactive educational experiences.
 
-**Key Features**
-- AI-powered learning assistance
-- Interactive learning modules
-- LLM API integration
-- Learning analytics
-- Gamification
+
 
 **Built With:** `Next.js` `React` `TypeScript` `Supabase`
 

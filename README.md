@@ -106,12 +106,6 @@ An enterprise-style employee management platform designed to streamline organiza
 
 Currently working on the Medhavatika digital platform, focusing on application development and functionality.
 
-**Development Focus**
-- Feature implementation
-- Application development
-- Local environment testing
-- Functionality improvements
-
 <kbd>ACTIVE DEVELOPMENT</kbd>
 
 ---

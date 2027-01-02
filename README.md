@@ -124,14 +124,6 @@ I'm interested in building intelligent applications that combine traditional sof
 
 </div>
 
-| Area | Focus |
-|---|---|
-| Generative AI | AI-powered applications |
-| LLMs | Language model integration |
-| Prompt Engineering | Effective AI interactions |
-| AI Agents | Intelligent automation |
-| System Design | Scalable architectures |
-| SaaS | Modern application ecosystems |
 
 **Currently Exploring**
 
